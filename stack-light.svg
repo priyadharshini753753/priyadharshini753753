@@ -1,0 +1,333 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1280"
+     height="570"
+     viewBox="0 0 1280 570"
+     role="img"
+     aria-labelledby="title desc">
+
+  <title id="title">Priya's Technology Toolbox</title>
+  <desc id="desc">32 development technologies displayed in animated light red tiles.</desc>
+
+  <defs>
+    <style>
+      .background {
+        fill: #FBF3EC;
+        stroke: #EAD3CC;
+        stroke-width: 2;
+      }
+
+      .heading {
+        fill: #1E0B0C;
+        font-family: monospace;
+        font-size: 23px;
+        font-weight: 700;
+        letter-spacing: 2px;
+      }
+
+      .subtitle {
+        fill: #7A5E5A;
+        font-family: monospace;
+        font-size: 12px;
+      }
+
+      .tile {
+        fill: #F1E2DD;
+        stroke: #EAD3CC;
+        stroke-width: 1.3;
+      }
+
+      .label {
+        fill: #1E0B0C;
+        font-family: monospace;
+        font-size: 12px;
+        font-weight: 600;
+        text-anchor: middle;
+      }
+
+      .symbol {
+        fill: #E1141A;
+        font-family: monospace;
+        font-size: 23px;
+        font-weight: 800;
+        text-anchor: middle;
+      }
+
+      .category {
+        fill: #7A5E5A;
+        font-family: monospace;
+        font-size: 10px;
+        letter-spacing: 1.5px;
+      }
+
+      .tile-group {
+        transform-box: fill-box;
+        transform-origin: center;
+        opacity: 0;
+        animation: flip-in 700ms ease forwards;
+      }
+
+      @keyframes flip-in {
+        0% {
+          opacity: 0;
+          scale: .85;
+        }
+        65% {
+          opacity: 1;
+          scale: 1.03;
+        }
+        100% {
+          opacity: 1;
+          scale: 1;
+        }
+      }
+
+      .tile-group:nth-of-type(1) { animation-delay: .1s; }
+      .tile-group:nth-of-type(2) { animation-delay: .16s; }
+      .tile-group:nth-of-type(3) { animation-delay: .22s; }
+      .tile-group:nth-of-type(4) { animation-delay: .28s; }
+      .tile-group:nth-of-type(5) { animation-delay: .34s; }
+      .tile-group:nth-of-type(6) { animation-delay: .40s; }
+      .tile-group:nth-of-type(7) { animation-delay: .46s; }
+      .tile-group:nth-of-type(8) { animation-delay: .52s; }
+
+      .tile-group:nth-of-type(n+9):nth-of-type(-n+16) {
+        animation-delay: .6s;
+      }
+
+      .tile-group:nth-of-type(n+17):nth-of-type(-n+24) {
+        animation-delay: .9s;
+      }
+
+      .tile-group:nth-of-type(n+25) {
+        animation-delay: 1.2s;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .tile-group {
+          animation: none;
+          opacity: 1;
+          scale: 1;
+        }
+      }
+    </style>
+  </defs>
+
+  <!-- BACKGROUND -->
+  <rect class="background" x="1" y="1" width="1278" height="568" rx="20"/>
+
+  <!-- HEADER -->
+  <text class="heading" x="38" y="48">TOOLBOX / STACK</text>
+  <text class="subtitle" x="40" y="72">TECHNOLOGIES I USE TO BUILD THINGS</text>
+
+  <rect x="1080" y="27" width="160" height="30"
+        rx="15" fill="#F7C6BF" stroke="#EAD3CC"/>
+  <circle cx="1098" cy="42" r="4" fill="#E1141A"/>
+  <text x="1110" y="46" fill="#9A0B10"
+        font-family="monospace" font-size="11">32 TECHNOLOGIES</text>
+
+  <!-- FRONTEND -->
+  <text class="category" x="38" y="108">FRONTEND</text>
+
+  <g class="tile-group" transform="translate(30 122)">
+    <rect class="tile" width="142" height="82" rx="12"/>
+    <text class="symbol" x="71" y="39">HTML</text>
+    <text class="label" x="71" y="63">HTML5</text>
+  </g>
+
+  <g class="tile-group" transform="translate(184 122)">
+    <rect class="tile" width="142" height="82" rx="12"/>
+    <text class="symbol" x="71" y="39">CSS</text>
+    <text class="label" x="71" y="63">CSS3</text>
+  </g>
+
+  <g class="tile-group" transform="translate(338 122)">
+    <rect class="tile" width="142" height="82" rx="12"/>
+    <text class="symbol" x="71" y="39">JS</text>
+    <text class="label" x="71" y="63">JavaScript</text>
+  </g>
+
+  <g class="tile-group" transform="translate(492 122)">
+    <rect class="tile" width="142" height="82" rx="12"/>
+    <text class="symbol" x="71" y="39">TS</text>
+    <text class="label" x="71" y="63">TypeScript</text>
+  </g>
+
+  <g class="tile-group" transform="translate(646 122)">
+    <rect class="tile" width="142" height="82" rx="12"/>
+    <text class="symbol" x="71" y="39">RE</text>
+    <text class="label" x="71" y="63">React</text>
+  </g>
+
+  <g class="tile-group" transform="translate(800 122)">
+    <rect class="tile" width="142" height="82" rx="12"/>
+    <text class="symbol" x="71" y="39">V</text>
+    <text class="label" x="71" y="63">Vite</text>
+  </g>
+
+  <g class="tile-group" transform="translate(954 122)">
+    <rect class="tile" width="142" height="82" rx="12"/>
+    <text class="symbol" x="71" y="39">N</text>
+    <text class="label" x="71" y="63">Next.js</text>
+  </g>
+
+  <g class="tile-group" transform="translate(1108 122)">
+    <rect class="tile" width="142" height="82" rx="12"/>
+    <text class="symbol" x="71" y="39">TW</text>
+    <text class="label" x="71" y="63">Tailwind CSS</text>
+  </g>
+
+  <!-- BACKEND / DATABASE -->
+  <text class="category" x="38" y="232">BACKEND / DATABASE</text>
+
+  <g class="tile-group" transform="translate(30 246)">
+    <rect class="tile" width="142" height="82" rx="12"/>
+    <text class="symbol" x="71" y="39">JS</text>
+    <text class="label" x="71" y="63">Node.js</text>
+  </g>
+
+  <g class="tile-group" transform="translate(184 246)">
+    <rect class="tile" width="142" height="82" rx="12"/>
+    <text class="symbol" x="71" y="39">EX</text>
+    <text class="label" x="71" y="63">Express</text>
+  </g>
+
+  <g class="tile-group" transform="translate(338 246)">
+    <rect class="tile" width="142" height="82" rx="12"/>
+    <text class="symbol" x="71" y="39">M</text>
+    <text class="label" x="71" y="63">MongoDB</text>
+  </g>
+
+  <g class="tile-group" transform="translate(492 246)">
+    <rect class="tile" width="142" height="82" rx="12"/>
+    <text class="symbol" x="71" y="39">SQL</text>
+    <text class="label" x="71" y="63">MySQL</text>
+  </g>
+
+  <g class="tile-group" transform="translate(646 246)">
+    <rect class="tile" width="142" height="82" rx="12"/>
+    <text class="symbol" x="71" y="39">PG</text>
+    <text class="label" x="71" y="63">PostgreSQL</text>
+  </g>
+
+  <g class="tile-group" transform="translate(800 246)">
+    <rect class="tile" width="142" height="82" rx="12"/>
+    <text class="symbol" x="71" y="39">DB</text>
+    <text class="label" x="71" y="63">SQLite</text>
+  </g>
+
+  <g class="tile-group" transform="translate(954 246)">
+    <rect class="tile" width="142" height="82" rx="12"/>
+    <text class="symbol" x="71" y="39">PY</text>
+    <text class="label" x="71" y="63">Python</text>
+  </g>
+
+  <g class="tile-group" transform="translate(1108 246)">
+    <rect class="tile" width="142" height="82" rx="12"/>
+    <text class="symbol" x="71" y="39">F</text>
+    <text class="label" x="71" y="63">Flask</text>
+  </g>
+
+  <!-- FRAMEWORKS / LANGUAGES -->
+  <text class="category" x="38" y="356">FRAMEWORKS / LANGUAGES</text>
+
+  <g class="tile-group" transform="translate(30 370)">
+    <rect class="tile" width="142" height="82" rx="12"/>
+    <text class="symbol" x="71" y="39">DJ</text>
+    <text class="label" x="71" y="63">Django</text>
+  </g>
+
+  <g class="tile-group" transform="translate(184 370)">
+    <rect class="tile" width="142" height="82" rx="12"/>
+    <text class="symbol" x="71" y="39">J</text>
+    <text class="label" x="71" y="63">Java</text>
+  </g>
+
+  <g class="tile-group" transform="translate(338 370)">
+    <rect class="tile" width="142" height="82" rx="12"/>
+    <text class="symbol" x="71" y="39">SB</text>
+    <text class="label" x="71" y="63">Spring Boot</text>
+  </g>
+
+  <g class="tile-group" transform="translate(492 370)">
+    <rect class="tile" width="142" height="82" rx="12"/>
+    <text class="symbol" x="71" y="39">L</text>
+    <text class="label" x="71" y="63">Laravel</text>
+  </g>
+
+  <g class="tile-group" transform="translate(646 370)">
+    <rect class="tile" width="142" height="82" rx="12"/>
+    <text class="symbol" x="71" y="39">G</text>
+    <text class="label" x="71" y="63">Git</text>
+  </g>
+
+  <g class="tile-group" transform="translate(800 370)">
+    <rect class="tile" width="142" height="82" rx="12"/>
+    <text class="symbol" x="71" y="39">GH</text>
+    <text class="label" x="71" y="63">GitHub</text>
+  </g>
+
+  <g class="tile-group" transform="translate(954 370)">
+    <rect class="tile" width="142" height="82" rx="12"/>
+    <text class="symbol" x="71" y="39">VSC</text>
+    <text class="label" x="71" y="63">VS Code</text>
+  </g>
+
+  <g class="tile-group" transform="translate(1108 370)">
+    <rect class="tile" width="142" height="82" rx="12"/>
+    <text class="symbol" x="71" y="39">P</text>
+    <text class="label" x="71" y="63">Postman</text>
+  </g>
+
+  <!-- DESIGN / TOOLS / DEPLOYMENT -->
+  <text class="category" x="38" y="480">DESIGN / TOOLS / DEPLOYMENT</text>
+
+  <g class="tile-group" transform="translate(30 494)">
+    <rect class="tile" width="142" height="58" rx="12"/>
+    <text class="symbol" x="71" y="28">F</text>
+    <text class="label" x="71" y="47">Figma</text>
+  </g>
+
+  <g class="tile-group" transform="translate(184 494)">
+    <rect class="tile" width="142" height="58" rx="12"/>
+    <text class="symbol" x="71" y="28">▲</text>
+    <text class="label" x="71" y="47">Vercel</text>
+  </g>
+
+  <g class="tile-group" transform="translate(338 494)">
+    <rect class="tile" width="142" height="58" rx="12"/>
+    <text class="symbol" x="71" y="28">N</text>
+    <text class="label" x="71" y="47">Netlify</text>
+  </g>
+
+  <g class="tile-group" transform="translate(492 494)">
+    <rect class="tile" width="142" height="58" rx="12"/>
+    <text class="symbol" x="71" y="28">API</text>
+    <text class="label" x="71" y="47">OpenAPI</text>
+  </g>
+
+  <g class="tile-group" transform="translate(646 494)">
+    <rect class="tile" width="142" height="58" rx="12"/>
+    <text class="symbol" x="71" y="28">XLS</text>
+    <text class="label" x="71" y="47">Excel</text>
+  </g>
+
+  <g class="tile-group" transform="translate(800 494)">
+    <rect class="tile" width="142" height="58" rx="12"/>
+    <text class="symbol" x="71" y="28">MUI</text>
+    <text class="label" x="71" y="47">Material UI</text>
+  </g>
+
+  <g class="tile-group" transform="translate(954 494)">
+    <rect class="tile" width="142" height="58" rx="12"/>
+    <text class="symbol" x="71" y="28">RWD</text>
+    <text class="label" x="71" y="47">Responsive</text>
+  </g>
+
+  <g class="tile-group" transform="translate(1108 494)">
+    <rect class="tile" width="142" height="58" rx="12"/>
+    <text class="symbol" x="71" y="28">UI</text>
+    <text class="label" x="71" y="47">UI/UX Design</text>
+  </g>
+
+</svg>

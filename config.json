@@ -1,0 +1,128 @@
+{
+  "username": "priyadharshini753753",
+  "name": "Priya",
+  "role": "Web Designer & Full Stack Developer",
+  "location": "Madurai, India",
+  "theme": "red",
+  "avatarPath": "profile/assets/avatar.png",
+  "about": [
+    "Computer Science student building responsive web apps.",
+    "Interested in full-stack development, UI design and practical problem solving.",
+    "Learning the MERN stack, MongoDB and modern web technologies.",
+    "Built the MI Club college website and several academic projects."
+  ],
+  "stack": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Vite",
+    "Next.js",
+    "Tailwind CSS",
+    "Node.js",
+    "Express",
+    "Python",
+    "Flask",
+    "Django",
+    "Java",
+    "Spring Boot",
+    "Laravel",
+    "MongoDB",
+    "MySQL",
+    "PostgreSQL",
+    "SQLite",
+    "Git",
+    "GitHub",
+    "VS Code",
+    "Postman",
+    "Figma",
+    "Vercel",
+    "Netlify",
+    "OpenAPI",
+    "Excel",
+    "Material UI",
+    "Responsive Web Design",
+    "UI/UX Design"
+  ],
+  "projects": [
+    {
+      "name": "Ransomware Detection",
+      "description": "Flask-based ransomware classification using machine learning and deep learning.",
+      "language": "Python",
+      "tags": [
+        "Flask",
+        "Machine Learning",
+        "Deep Learning"
+      ],
+      "repo": "",
+      "featured": true
+    },
+    {
+      "name": "Jackie Jeans",
+      "description": "AI-powered smart-fit experience with an AI voice stylist.",
+      "language": "JavaScript",
+      "tags": [
+        "Next.js",
+        "Tailwind CSS",
+        "Web Speech API"
+      ],
+      "repo": "",
+      "featured": true
+    },
+    {
+      "name": "Madurai Bus Tracker",
+      "description": "Public transport web app with routes, stops, timings and interactive maps.",
+      "language": "JavaScript",
+      "tags": [
+        "React",
+        "Vite",
+        "Leaflet",
+        "PWA"
+      ],
+      "repo": "",
+      "featured": true
+    },
+    {
+      "name": "Ancient Codes to Modern Cryptography",
+      "description": "Interactive cryptography learning website with Arduino LED integration.",
+      "language": "JavaScript",
+      "tags": [
+        "HTML",
+        "Canvas",
+        "Arduino"
+      ],
+      "repo": "",
+      "featured": true
+    },
+    {
+      "name": "Bookstore Management System",
+      "description": "REST API system with CRUD operations for books, orders and users.",
+      "language": "JavaScript",
+      "tags": [
+        "REST API",
+        "CRUD",
+        "Backend Development"
+      ],
+      "repo": "",
+      "featured": false
+    }
+  ],
+  "links": {
+    "github": "https://github.com/priyadharshini753753",
+    "linkedin": "https://www.linkedin.com/in/priya-dharshini-076342389",
+    "portfolio": "https://portfoliooo-bice-xi.vercel.app",
+    "email": "mailto:priya.dharshini753753@gmail.com",
+    "instagram": ""
+  },
+  "bio": "I'm a Computer Science student passionate about building responsive web applications, creative UI designs and scalable full-stack solutions.",
+  "education": "B.Sc Computer Science (2024–2027)",
+  "college": "Mangayarkarasi College of Arts and Science for Women",
+  "interests": [
+    "Full Stack Development",
+    "Web Design",
+    "UI/UX",
+    "Machine Learning"
+  ],
+  "fontPath": "profile/assets/JetBrainsMono-Regular.ttf"
+}

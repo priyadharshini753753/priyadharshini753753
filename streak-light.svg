@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="230" viewBox="0 0 1280 230" role="img" aria-label="GitHub contribution activity and streak">
+<title>GitHub contribution activity and streak</title>
+<defs><style>
+ text{font-family:'JetBrains Mono','SFMono-Regular',Consolas,monospace;letter-spacing:.15px}
+ .tile{transform-box:fill-box;transform-origin:center;animation:pop 12s ease-in-out infinite}
+ .tile:nth-of-type(3n){animation-delay:.12s}.tile:nth-of-type(4n){animation-delay:.24s}.tile:nth-of-type(5n){animation-delay:.36s}
+ .draw{stroke-dasharray:700;stroke-dashoffset:700;animation:draw 12s ease-in-out infinite}
+ @keyframes pop{0%,5%{opacity:0;transform:scale(.2)}18%,82%{opacity:1;transform:scale(1)}94%,100%{opacity:0;transform:scale(.2)}}
+ @keyframes draw{0%,8%{stroke-dashoffset:700}35%,82%{stroke-dashoffset:0}96%,100%{stroke-dashoffset:700}}
+ @media(prefers-reduced-motion:reduce){.tile,.draw{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}}
+</style></defs>
+<rect x="1" y="1" width="1278" height="228" rx="22" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+<text x="38" y="43" font-size="21" fill="#1E0B0C" font-weight="700" text-anchor="start">CONTRIBUTION ACTIVITY</text><text x="790" y="112" font-size="25" fill="#1E0B0C" font-weight="800" text-anchor="start">0</text><text x="790" y="137" font-size="9" fill="#7A5E5A" font-weight="600" text-anchor="start">TOTAL CONTRIBUTIONS</text><text x="945" y="112" font-size="25" fill="#1E0B0C" font-weight="800" text-anchor="start">0 days</text><text x="945" y="137" font-size="9" fill="#7A5E5A" font-weight="600" text-anchor="start">CURRENT STREAK</text><text x="945" y="158" font-size="8" fill="#7A5E5A" font-weight="400" text-anchor="start">No active streak</text><text x="1100" y="112" font-size="25" fill="#1E0B0C" font-weight="800" text-anchor="start">0 days</text><text x="1100" y="137" font-size="9" fill="#7A5E5A" font-weight="600" text-anchor="start">LONGEST STREAK</text><text x="1100" y="158" font-size="8" fill="#7A5E5A" font-weight="400" text-anchor="start">—</text><text x="790" y="190" font-size="11" fill="#7A5E5A" font-weight="400" text-anchor="start">Daily activity from GitHub contribution calendar</text><g><text x="1252" y="215" font-size="11" fill="#7A5E5A" font-weight="600" text-anchor="end">SAMPLE DATA · ADD GITHUB_TOKEN</text></g></svg>
