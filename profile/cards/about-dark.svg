@@ -1,12 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="220" viewBox="0 0 1280 220">
-  <rect width="100%" height="100%" rx="20" fill="#140A0B" stroke="#2E1A1C" stroke-width="3"/>
-  <style>
-    text { font-family: monospace; }
-    .pixel { animation: pop 12s infinite; transform-box: fill-box; transform-origin: center; }
-    @keyframes pop { 0%,8% { opacity:0; transform:scale(.2) } 18%,85% { opacity:1; transform:scale(1) } 95%,100% { opacity:0; transform:scale(.2) } }
-    @media (prefers-reduced-motion: reduce) { .pixel { animation:none; opacity:1; transform:none; } }
-  </style>
-  <text x="40" y="55" font-size="27" font-weight="bold" fill="#FBF3EC">git log --graph</text>
-  <text x="75" y="105" font-size="19" fill="#FBF3EC">● Building my GitHub profile README with animated SVG cards</text><text x="75" y="137" font-size="19" fill="#FBF3EC">● Learning MERN stack and MongoDB</text><text x="75" y="169" font-size="19" fill="#FBF3EC">● Built the MI Club college website</text><text x="75" y="201" font-size="19" fill="#FBF3EC">● Started my Computer Science journey in 2024</text>
-  <text x="1090" y="200" font-size="13" fill="#A98F8B">Sample data</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="270" viewBox="0 0 1280 270" role="img" aria-label="About and git log">
+<title>About and git log</title>
+<defs><style>
+ text{font-family:'JetBrains Mono','SFMono-Regular',Consolas,monospace;letter-spacing:.15px}
+ .tile{transform-box:fill-box;transform-origin:center;animation:pop 12s ease-in-out infinite}
+ .tile:nth-of-type(3n){animation-delay:.12s}.tile:nth-of-type(4n){animation-delay:.24s}.tile:nth-of-type(5n){animation-delay:.36s}
+ .draw{stroke-dasharray:700;stroke-dashoffset:700;animation:draw 12s ease-in-out infinite}
+ @keyframes pop{0%,5%{opacity:0;transform:scale(.2)}18%,82%{opacity:1;transform:scale(1)}94%,100%{opacity:0;transform:scale(.2)}}
+ @keyframes draw{0%,8%{stroke-dashoffset:700}35%,82%{stroke-dashoffset:0}96%,100%{stroke-dashoffset:700}}
+ @media(prefers-reduced-motion:reduce){.tile,.draw{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}}
+</style></defs>
+<rect x="1" y="1" width="1278" height="268" rx="22" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+<text x="42" y="55" font-size="22" fill="#FBF3EC" font-weight="700" text-anchor="start">git log --graph --oneline</text><path d="M58 86 L58 216" fill="none" stroke="#FF5A5E" stroke-width="3" class="draw"/><circle cx="58" cy="100" r="5" fill="#FF5A5E"/><text x="82" y="105" font-size="12" fill="#A98F8B" font-weight="600" text-anchor="start">● 01</text><text x="150" y="105" font-size="16" fill="#FBF3EC" font-weight="400" text-anchor="start">Computer Science student building responsive web apps.</text><circle cx="58" cy="136" r="5" fill="#FF5A5E"/><text x="82" y="141" font-size="12" fill="#A98F8B" font-weight="600" text-anchor="start">● 02</text><text x="150" y="141" font-size="16" fill="#FBF3EC" font-weight="400" text-anchor="start">Interested in full-stack development, UI design and practical problem solving.</text><circle cx="58" cy="172" r="5" fill="#FF5A5E"/><text x="82" y="177" font-size="12" fill="#A98F8B" font-weight="600" text-anchor="start">● 03</text><text x="150" y="177" font-size="16" fill="#FBF3EC" font-weight="400" text-anchor="start">Learning the MERN stack, MongoDB and modern web technologies.</text><circle cx="58" cy="208" r="5" fill="#FF5A5E"/><text x="82" y="213" font-size="12" fill="#A98F8B" font-weight="600" text-anchor="start">● 04</text><text x="150" y="213" font-size="16" fill="#FBF3EC" font-weight="400" text-anchor="start">Built the MI Club college website and several academic projects.</text><text x="42" y="238" font-size="11" fill="#FF5A5E" font-weight="600" text-anchor="start">(HEAD -&gt; main)</text></svg>
