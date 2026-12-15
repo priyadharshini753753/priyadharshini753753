@@ -1,0 +1,30 @@
+
+{
+  "projects": [
+    {
+      "name": "Ransomware Detection",
+      "description": "Flask-based malware classification system using Machine Learning and Deep Learning.",
+      "tech": ["Python", "Flask", "ML", "DL"]
+    },
+    {
+      "name": "Jackie Jeans",
+      "description": "AI-powered smart fit onboarding with an AI voice stylist.",
+      "tech": ["Next.js", "Tailwind CSS", "Framer Motion", "Web Speech API"]
+    },
+    {
+      "name": "Madurai Bus Tracker",
+      "description": "Public transport navigation web app with bus routes, timings and interactive maps.",
+      "tech": ["React.js", "Vite", "Leaflet", "PWA"]
+    },
+    {
+      "name": "Ancient Codes to Modern Cryptography",
+      "description": "Interactive cryptography learning website with Arduino LED integration.",
+      "tech": ["HTML", "JavaScript", "Canvas", "Arduino"]
+    },
+    {
+      "name": "Bookstore Management System",
+      "description": "REST API system with CRUD operations for books, orders and users.",
+      "tech": ["REST API", "Backend Development"]
+    }
+  ]
+}

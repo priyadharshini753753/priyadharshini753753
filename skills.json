@@ -1,0 +1,42 @@
+
+{
+  "frontend": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "TypeScript",
+    "React.js",
+    "Vite",
+    "Material UI",
+    "Responsive Web Design",
+    "UI/UX Design"
+  ],
+  "backend": [
+    "Node.js",
+    "Express.js",
+    "Django",
+    "Spring Boot",
+    "Laravel"
+  ],
+  "database": [
+    "MySQL",
+    "PostgreSQL",
+    "MongoDB",
+    "SQLite"
+  ],
+  "programmingLanguages": [
+    "Java",
+    "Python"
+  ],
+  "tools": [
+    "Vercel",
+    "Netlify",
+    "Git",
+    "GitHub",
+    "VS Code",
+    "Postman",
+    "Figma",
+    "OpenAPI",
+    "Excel"
+  ]
+}

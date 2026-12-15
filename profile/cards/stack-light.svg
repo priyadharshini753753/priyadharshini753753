@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="220" viewBox="0 0 1280 220">
+  <rect width="100%" height="100%" rx="20" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="3"/>
+  <style>
+    text { font-family: monospace; }
+    .pixel { animation: pop 12s infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes pop { 0%,8% { opacity:0; transform:scale(.2) } 18%,85% { opacity:1; transform:scale(1) } 95%,100% { opacity:0; transform:scale(.2) } }
+    @media (prefers-reduced-motion: reduce) { .pixel { animation:none; opacity:1; transform:none; } }
+  </style>
+  <text x="40" y="55" font-size="27" font-weight="bold" fill="#1E0B0C">TECH STACK</text>
+  <rect x="40" y="90" width="135" height="40" rx="7" fill="#F1E2DD"/>
+    <text x="107" y="116" text-anchor="middle" font-size="14" fill="#1E0B0C">HTML</text><rect x="190" y="90" width="135" height="40" rx="7" fill="#F7C6BF"/>
+    <text x="257" y="116" text-anchor="middle" font-size="14" fill="#1E0B0C">CSS</text><rect x="340" y="90" width="135" height="40" rx="7" fill="#F08A80"/>
+    <text x="407" y="116" text-anchor="middle" font-size="14" fill="#1E0B0C">JavaScript</text><rect x="490" y="90" width="135" height="40" rx="7" fill="#E1141A"/>
+    <text x="557" y="116" text-anchor="middle" font-size="14" fill="#1E0B0C">React</text><rect x="640" y="90" width="135" height="40" rx="7" fill="#9A0B10"/>
+    <text x="707" y="116" text-anchor="middle" font-size="14" fill="#1E0B0C">Vite</text><rect x="790" y="90" width="135" height="40" rx="7" fill="#F1E2DD"/>
+    <text x="857" y="116" text-anchor="middle" font-size="14" fill="#1E0B0C">Node.js</text><rect x="940" y="90" width="135" height="40" rx="7" fill="#F7C6BF"/>
+    <text x="1007" y="116" text-anchor="middle" font-size="14" fill="#1E0B0C">Express</text><rect x="1090" y="90" width="135" height="40" rx="7" fill="#F08A80"/>
+    <text x="1157" y="116" text-anchor="middle" font-size="14" fill="#1E0B0C">MongoDB</text><rect x="40" y="145" width="135" height="40" rx="7" fill="#E1141A"/>
+    <text x="107" y="171" text-anchor="middle" font-size="14" fill="#1E0B0C">MySQL</text><rect x="190" y="145" width="135" height="40" rx="7" fill="#9A0B10"/>
+    <text x="257" y="171" text-anchor="middle" font-size="14" fill="#1E0B0C">Python</text><rect x="340" y="145" width="135" height="40" rx="7" fill="#F1E2DD"/>
+    <text x="407" y="171" text-anchor="middle" font-size="14" fill="#1E0B0C">Flask</text><rect x="490" y="145" width="135" height="40" rx="7" fill="#F7C6BF"/>
+    <text x="557" y="171" text-anchor="middle" font-size="14" fill="#1E0B0C">Git</text><rect x="640" y="145" width="135" height="40" rx="7" fill="#F08A80"/>
+    <text x="707" y="171" text-anchor="middle" font-size="14" fill="#1E0B0C">GitHub</text><rect x="790" y="145" width="135" height="40" rx="7" fill="#E1141A"/>
+    <text x="857" y="171" text-anchor="middle" font-size="14" fill="#1E0B0C">Figma</text><rect x="940" y="145" width="135" height="40" rx="7" fill="#9A0B10"/>
+    <text x="1007" y="171" text-anchor="middle" font-size="14" fill="#1E0B0C">Vercel</text><rect x="1090" y="145" width="135" height="40" rx="7" fill="#F1E2DD"/>
+    <text x="1157" y="171" text-anchor="middle" font-size="14" fill="#1E0B0C">Netlify</text>
+  <text x="1090" y="200" font-size="13" fill="#7A5E5A">Sample data</text>
+</svg>

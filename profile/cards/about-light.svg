@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="220" viewBox="0 0 1280 220">
+  <rect width="100%" height="100%" rx="20" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="3"/>
+  <style>
+    text { font-family: monospace; }
+    .pixel { animation: pop 12s infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes pop { 0%,8% { opacity:0; transform:scale(.2) } 18%,85% { opacity:1; transform:scale(1) } 95%,100% { opacity:0; transform:scale(.2) } }
+    @media (prefers-reduced-motion: reduce) { .pixel { animation:none; opacity:1; transform:none; } }
+  </style>
+  <text x="40" y="55" font-size="27" font-weight="bold" fill="#1E0B0C">git log --graph</text>
+  <text x="75" y="105" font-size="19" fill="#1E0B0C">● Building my GitHub profile README with animated SVG cards</text><text x="75" y="137" font-size="19" fill="#1E0B0C">● Learning MERN stack and MongoDB</text><text x="75" y="169" font-size="19" fill="#1E0B0C">● Built the MI Club college website</text><text x="75" y="201" font-size="19" fill="#1E0B0C">● Started my Computer Science journey in 2024</text>
+  <text x="1090" y="200" font-size="13" fill="#7A5E5A">Sample data</text>
+</svg>

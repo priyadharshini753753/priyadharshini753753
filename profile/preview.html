@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitHub Profile Cards Preview</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 30px 16px;
+        background: #eee;
+        font-family: Arial, sans-serif;
+      }
+      .preview {
+        max-width: 900px;
+        margin: auto;
+      }
+      .theme {
+        background: white;
+        padding: 20px;
+        margin: 25px 0;
+        border-radius: 12px;
+      }
+      img {
+        display: block;
+        width: 100%;
+        height: auto;
+        margin: 12px 0;
+      }
+      h2 {
+        color: #333;
+      }
+      .dark {
+        background: #140a0b;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="preview">
+      <h1>Priya's GitHub Profile Preview</h1>
+
+      <section class="theme">
+        <h2>Light Mode</h2>
+        <div id="light"></div>
+      </section>
+
+      <section class="theme dark">
+        <h2>Dark Mode</h2>
+        <div id="dark"></div>
+      </section>
+    </main>
+
+    <script>
+      const cards = [
+        "header",
+        "about",
+        "stack",
+        "stats",
+        "languages",
+        "streak",
+        "projects",
+        "links",
+        "footer",
+      ];
+
+      for (const theme of ["light", "dark"]) {
+        document.getElementById(theme).innerHTML = cards
+          .map(
+            (name) =>
+              `<img src="profile/cards/${name}-${theme}.svg"
+           alt="${name} profile card">`,
+          )
+          .join("");
+      }
+    </script>
+  </body>
+</html>

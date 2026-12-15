@@ -1,0 +1,39 @@
+
+{
+  "username": "priyadharshini753753",
+  "name": "Priya",
+  "role": "Web Designer & Full Stack Developer",
+  "location": "Madurai, India",
+  "theme": "red",
+  "about": [
+    "Building my GitHub profile README with animated SVG cards",
+    "Learning MERN stack and MongoDB",
+    "Built the MI Club college website",
+    "Started my Computer Science journey in 2024"
+  ],
+  "stack": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Vite",
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "MySQL",
+    "Python",
+    "Flask",
+    "Git",
+    "GitHub",
+    "Figma",
+    "Vercel",
+    "Netlify"
+  ],
+  "projects": [],
+  "links": {
+    "github": "https://github.com/priyadharshini753753",
+    "linkedin": "https://www.linkedin.com/in/priya-dharshini-076342389",
+    "instagram": "",
+    "email": ""
+  }
+}

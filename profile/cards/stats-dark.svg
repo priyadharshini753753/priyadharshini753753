@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="210" viewBox="0 0 1280 210">
+  <rect width="100%" height="100%" rx="20" fill="#140A0B" stroke="#2E1A1C" stroke-width="3"/>
+  <style>
+    text { font-family: monospace; }
+    .pixel { animation: pop 12s infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes pop { 0%,8% { opacity:0; transform:scale(.2) } 18%,85% { opacity:1; transform:scale(1) } 95%,100% { opacity:0; transform:scale(.2) } }
+    @media (prefers-reduced-motion: reduce) { .pixel { animation:none; opacity:1; transform:none; } }
+  </style>
+  <text x="40" y="55" font-size="27" font-weight="bold" fill="#FBF3EC">GITHUB STATS</text>
+  <text x="35" y="115" font-size="17" fill="#A98F8B">Commits</text>
+    <text x="35" y="165" font-size="34" font-weight="bold" fill="#FBF3EC">0</text><text x="280" y="115" font-size="17" fill="#A98F8B">Pull Requests</text>
+    <text x="280" y="165" font-size="34" font-weight="bold" fill="#FBF3EC">0</text><text x="525" y="115" font-size="17" fill="#A98F8B">Issues</text>
+    <text x="525" y="165" font-size="34" font-weight="bold" fill="#FBF3EC">0</text><text x="770" y="115" font-size="17" fill="#A98F8B">Stars</text>
+    <text x="770" y="165" font-size="34" font-weight="bold" fill="#FBF3EC">0</text><text x="1015" y="115" font-size="17" fill="#A98F8B">Repositories</text>
+    <text x="1015" y="165" font-size="34" font-weight="bold" fill="#FBF3EC">0</text>
+  <text x="1090" y="190" font-size="13" fill="#A98F8B">Sample data</text>
+</svg>

@@ -1,0 +1,15 @@
+
+{
+  "greeting": "Hi, I'm Priya",
+  "headline": "Web Designer & Full Stack Developer",
+  "bio": "I'm a Computer Science student passionate about building responsive web applications, creative UI designs and scalable full-stack solutions.",
+  "education": "B.Sc Computer Science (2024–2027)",
+  "college": "Mangayarkarasi College of Arts and Science for Women",
+  "location": "Madurai, Tamil Nadu, India",
+  "interests": [
+    "Full Stack Development",
+    "Web Design",
+    "UI/UX",
+    "Machine Learning"
+  ]
+}
